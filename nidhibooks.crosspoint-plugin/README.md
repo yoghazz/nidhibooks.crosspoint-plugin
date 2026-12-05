@@ -24,7 +24,7 @@ Manual (sideload):
 Pemakaian
 ---------
 
-1. Pertama kali, layar menampilkan kode (contoh ABCD-1234) beserta QR.
+1. Pertama kali, layar menampilkan kode6 digit (contoh123-456) beserta QR.
 2. Pindai QR dengan ponsel (atau buka tautannya), login ke NidhiBooks
    bila diminta, lalu tekan "Setujui Perangkat".
 3. Katalog Rak Buku terbuka: pilih "Semua Buku", "Sedang Dibaca", atau
