@@ -1,9 +1,9 @@
 {
   "name": "nidhibooks",
   "title": "NidhiBooks",
-  "description": "Jelajahi Rak Buku NidhiBooks di e-reader: telusuri, cari, dan unduh buku (termasuk hasil beli dengan koin) ke kartu SD untuk dibaca offline.",
+  "description": "Browse your NidhiBooks bookshelf on CrossPoint: search and download EPUBs to the SD card. / Jelajahi Rak Buku NidhiBooks: telusuri, cari, dan unduh buku ke kartu SD.",
   "author": "NidhiBooks",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": {
     "firmware_family": ["crosspoint"],
     "plugin_api_min": 1
