@@ -1,0 +1,61 @@
+{
+  "title": "NidhiBooks",
+  "description": "Rak Buku NidhiBooks - telusuri, cari, dan unduh buku ke kartu SD.",
+  "token": {
+    "file": "token.json",
+    "path": "token"
+  },
+  "browse": {
+    "format": "json",
+    "url": "https://nidhibooks.aplikasi.online/api/plugin/books?page={page}&per_page={limit}&list={list_id}",
+    "method": "GET",
+    "headers": {
+      "Authorization": "Bearer {token}",
+      "Accept": "application/json"
+    },
+    "items": "items",
+    "fields": {
+      "title": "title",
+      "author": "author",
+      "id": "id",
+      "description": "description"
+    },
+    "page_size": 8,
+    "lists": [
+      { "title": "Semua Buku" },
+      { "title": "Sedang Dibaca", "id": "reading" },
+      { "title": "Selesai", "id": "finished" }
+    ],
+    "search": {
+      "url": "https://nidhibooks.aplikasi.online/api/plugin/books?page={page}&per_page={limit}&q={query}"
+    }
+  },
+  "download": {
+    "url": "https://nidhibooks.aplikasi.online/api/plugin/books/{id}/download",
+    "method": "GET",
+    "headers": {
+      "Authorization": "Bearer {token}"
+    },
+    "dest_dir": "/NidhiBooks",
+    "filename": "{title}.epub",
+    "sidecar": {
+      "path": "{dest}.meta.json",
+      "body": "{\"nidhibooks_id\":\"{id}\",\"source\":\"nidhibooks\"}"
+    }
+  },
+  "auth": {
+    "type": "device_code",
+    "request": {
+      "url": "https://nidhibooks.aplikasi.online/api/auth/device/code",
+      "method": "POST",
+      "headers": { "Content-Type": "application/json" },
+      "body": "{}"
+    },
+    "poll": {
+      "url": "https://nidhibooks.aplikasi.online/api/auth/device/poll",
+      "method": "POST",
+      "headers": { "Content-Type": "application/json" },
+      "body": "{\"device_code\":\"{device_code}\"}"
+    }
+  }
+}
