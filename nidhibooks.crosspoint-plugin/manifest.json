@@ -3,7 +3,7 @@
   "title": "NidhiBooks",
   "description": "Convert any PDF into a polished EPUB at NidhiBooks, then browse your library and download books straight to this reader. Start free: https://nidhibooks.aplikasi.online",
   "author": "NidhiBooks",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "compatibility": {
     "firmware_family": ["crosspoint"],
     "plugin_api_min": 1

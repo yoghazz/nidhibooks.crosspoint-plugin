@@ -22,9 +22,41 @@
     },
     "page_size": 8,
     "lists": [
-      { "title": "Semua Buku" },
-      { "title": "Sedang Dibaca", "id": "reading" },
-      { "title": "Selesai", "id": "finished" }
+      {
+        "title": "Semua Buku",
+        "notice": {
+          "id": "nidhi-download-info",
+          "once": true,
+          "title": "Unduh ke Kartu SD",
+          "message": "Pilih buku dari Rak Buku NidhiBooks untuk diunduh ke folder \\NidhiBooks pada kartu SD. Setelah unduhan selesai, buka Library dan pilih Refresh Library agar buku muncul.",
+          "confirm": "Mengerti",
+          "cancel": "Batal"
+        }
+      },
+      {
+        "title": "Sedang Dibaca",
+        "id": "reading",
+        "notice": {
+          "id": "nidhi-download-info",
+          "once": true,
+          "title": "Unduh ke Kartu SD",
+          "message": "Pilih buku dari Rak Buku NidhiBooks untuk diunduh ke folder \\NidhiBooks pada kartu SD. Setelah unduhan selesai, buka Library dan pilih Refresh Library agar buku muncul.",
+          "confirm": "Mengerti",
+          "cancel": "Batal"
+        }
+      },
+      {
+        "title": "Selesai",
+        "id": "finished",
+        "notice": {
+          "id": "nidhi-download-info",
+          "once": true,
+          "title": "Unduh ke Kartu SD",
+          "message": "Pilih buku dari Rak Buku NidhiBooks untuk diunduh ke folder \\NidhiBooks pada kartu SD. Setelah unduhan selesai, buka Library dan pilih Refresh Library agar buku muncul.",
+          "confirm": "Mengerti",
+          "cancel": "Batal"
+        }
+      }
     ],
     "search": {
       "url": "https://nidhibooks.aplikasi.online/api/plugin/books?page={page}&per_page={limit}&q={query}"
@@ -58,5 +90,5 @@
       "body": "{\"device_code\":\"{device_code}\"}"
     }
   },
-  "version": "1.0.3"
+  "version": "1.1.0"
 }

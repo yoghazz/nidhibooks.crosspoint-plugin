@@ -25,8 +25,9 @@ Pemakaian
 ---------
 
 1. Pertama kali, layar menampilkan kode6 digit (contoh123-456) beserta QR.
-2. Pindai QR dengan ponsel (atau buka tautannya), login ke NidhiBooks
-   bila diminta, lalu tekan "Setujui Perangkat".
+2. Pindai QR dengan ponsel (atau buka tautannya) - situs NidhiBooks terbuka
+   dan modal "Tautkan Perangkat" muncul otomatis dengan kode sudah terisi.
+   Login ke NidhiBooks bila diminta, lalu tekan "Tautkan Perangkat Sekarang".
 3. Katalog Rak Buku terbuka: pilih "Semua Buku", "Sedang Dibaca", atau
    "Selesai". Gunakan ikon pencarian untuk mencari judul atau penulis.
 4. Tekan sebuah buku untuk mengunduh. File tersimpan di /NidhiBooks/ pada

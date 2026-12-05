@@ -10,7 +10,7 @@ NidhiBooks (**https://nidhibooks.aplikasi.online**) is a PDF-to-EPUB converter a
 - **Your whole library, on device** — every book you own appears in the catalog, including books bought with coins through Ownership Transfer.
 - **Smart lists & search** — jump straight to *Reading* or *Finished*, or search by title and author with the e-reader keyboard.
 - **One-tap download** — books land in `/NidhiBooks/` on the SD card and show up in Library.
-- **One-time QR sign-in** — scan the code on the device, approve it on your phone, done. Your session stays safely on the SD card.
+- **One-time QR sign-in** — scan the QR code on the device, confirm it in the **Pair Device** dialog that opens on the NidhiBooks site, done. Your session stays safely on the SD card.
 
 ## How to install
 
@@ -20,7 +20,7 @@ NidhiBooks (**https://nidhibooks.aplikasi.online**) is a PDF-to-EPUB converter a
 
 ## How to use
 
-1. Sign in once with the QR code shown on the device.
+1. Sign in once: scan the QR code shown on the device - the NidhiBooks site opens with the **Pair Device** dialog prefilled. Log in if asked, then press **Pair Device Now**.
 2. Browse *All Books*, *Reading*, or *Finished* — or search for a title.
 3. Select a book to download it to `/NidhiBooks/` on the SD card.
 4. No books yet? Convert a PDF at **https://nidhibooks.aplikasi.online**, then refresh this catalog.
