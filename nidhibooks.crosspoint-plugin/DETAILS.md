@@ -1,14 +1,16 @@
 # NidhiBooks
 
-Browse your NidhiBooks bookshelf right on a CrossPoint e-reader — search, pick a book, and download it to the SD card for offline reading.
+**Turn any PDF into a polished EPUB — then read it right here on your CrossPoint.**
 
-## Features
+NidhiBooks (**https://nidhibooks.aplikasi.online**) is a PDF-to-EPUB converter and personal bookshelf in one. Upload a PDF, let the AI pipeline rebuild it into a clean, chapter-structured EPUB, and keep it in your library forever. This plugin connects that library to your e-reader.
 
-- **Bookshelf catalog** — every book you own (PDF conversions and books bought with coins via Ownership Transfer) appears on the device.
-- **Quick lists** — *All Books*, *Reading*, and *Finished*, based on your reading progress.
-- **On-device search** — find a title or author with the e-reader keyboard.
-- **One-tap download** — EPUBs are saved to `/NidhiBooks/` on the SD card and show up in Library.
-- **One-time QR sign-in** — scan the code from the device screen, approve it on your phone, done. No typing passwords on the e-reader.
+## Why you will love it
+
+- **Convert PDF → EPUB** — upload a PDF at https://nidhibooks.aplikasi.online and get a reflowable, chapter-structured EPUB. Scanned books are cleaned up with OCR + AI, so even old scans become readable.
+- **Your whole library, on device** — every book you own appears in the catalog, including books bought with coins through Ownership Transfer.
+- **Smart lists & search** — jump straight to *Reading* or *Finished*, or search by title and author with the e-reader keyboard.
+- **One-tap download** — books land in `/NidhiBooks/` on the SD card and show up in Library.
+- **One-time QR sign-in** — scan the code on the device, approve it on your phone, done. Your session stays safely on the SD card.
 
 ## How to install
 
@@ -16,44 +18,20 @@ Browse your NidhiBooks bookshelf right on a CrossPoint e-reader — search, pick
 
 **Manual:** copy this folder to `/plugins/nidhibooks/` on the SD card, enable *Settings → Connectivity → Plugins*, then open *Home → Plugins → NidhiBooks*.
 
+## How to use
+
+1. Sign in once with the QR code shown on the device.
+2. Browse *All Books*, *Reading*, or *Finished* — or search for a title.
+3. Select a book to download it to `/NidhiBooks/` on the SD card.
+4. No books yet? Convert a PDF at **https://nidhibooks.aplikasi.online**, then refresh this catalog.
+
 ## Privacy & security
 
-- The device session is stored as `token.json` inside the plugin folder on the SD card — do not share the plugin folder.
+- Your session is stored as `token.json` inside the plugin folder on the SD card — do not share the plugin folder.
 - The approval code is valid for 10 minutes and can be used only once.
-- Only the bookshelf of the approving account is accessed.
+- Only your own bookshelf is accessed.
 
 ## Requirements
 
 - CrossPoint 2.0 or newer (SD plugin system), with plugins enabled in Settings → Connectivity.
-- A NidhiBooks account (Google sign-in).
-
----
-
-# NidhiBooks (Bahasa Indonesia)
-
-Telusuri Rak Buku NidhiBooks langsung dari e-reader CrossPoint — cari, pilih buku, dan unduh ke kartu SD untuk dibaca offline.
-
-## Fitur
-
-- **Katalog Rak Buku** — semua buku Anda (konversi PDF dan buku hasil beli koin lewat Alih Kepemilikan) tampil di perangkat.
-- **Daftar cepat** — *Semua Buku*, *Sedang Dibaca*, dan *Selesai* sesuai progres baca Anda.
-- **Pencarian di perangkat** — cari judul atau penulis langsung dari keyboard e-reader.
-- **Unduh sekali sentuh** — EPUB tersimpan di `/NidhiBooks/` pada kartu SD dan muncul di Library.
-- **Login QR sekali** — pindai kode dari layar perangkat, setujui di ponsel, selesai. Tanpa mengetik password di e-reader.
-
-## Cara memasang
-
-**Lewat Plugin Hub:** Home → Plugins → Plugin Hub → cari *NidhiBooks* → Install.
-
-**Manual:** salin folder ini ke `/plugins/nidhibooks/` di kartu SD, aktifkan *Settings → Connectivity → Plugins*, lalu buka *Home → Plugins → NidhiBooks*.
-
-## Privasi & keamanan
-
-- Sesi perangkat disimpan sebagai `token.json` di dalam folder plugin pada kartu SD — jangan bagikan folder plugin.
-- Kode persetujuan berlaku 10 menit dan hanya bisa dipakai sekali.
-- Data yang diakses hanya Rak Buku milik akun yang menyetujui.
-
-## Persyaratan
-
-- Firmware CrossPoint 2.0 atau lebih baru (sistem SD plugin), plugin diaktifkan di Settings → Connectivity.
-- Akun NidhiBooks (login Google).
+- A free NidhiBooks account (Google sign-in): **https://nidhibooks.aplikasi.online**

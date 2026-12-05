@@ -1,6 +1,6 @@
 {
   "title": "NidhiBooks",
-  "description": "Rak Buku NidhiBooks - telusuri, cari, dan unduh buku ke kartu SD.",
+  "description": "Your NidhiBooks library on device - search and download books to the SD card.",
   "token": {
     "file": "token.json",
     "path": "token"
@@ -58,5 +58,5 @@
       "body": "{\"device_code\":\"{device_code}\"}"
     }
   },
-  "version": "1.0.1"
+  "version": "1.0.2"
 }
